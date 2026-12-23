@@ -28,7 +28,7 @@
     "dotenv": "^16.4.7",
     "drizzle-orm": "^0.45.4",
     "grammy": "^1.35.0",
-    "hono": "^4.13.17",
+    "hono": "^4.13.28",
     "qrcode-generator": "^1.4.4",
     "undici": "^7.30.2"
   },
